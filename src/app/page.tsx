@@ -66,19 +66,19 @@ export default function LandingPage() {
           testimonials={[
             {
               name: "Sarah Mitchell",              handle: "@creativedirector",              testimonial: "The team transformed our vision into a stunning digital presence. Exceptional work.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/side-view-beautiful-woman-with-folded-arms-looking-camera_23-2147876783.jpg?_wi=1",              imageAlt: "Sarah Mitchell"
+              imageSrc: "http://img.b2bpic.net/free-photo/side-view-beautiful-woman-with-folded-arms-looking-camera_23-2147876783.jpg",              imageAlt: "Sarah Mitchell"
             },
             {
               name: "James Chen",              handle: "@brandstrategy",              testimonial: "They understood our brand at a deep level and delivered beyond expectations.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-fashionable-well-dressed-man-with-beard-posing-outdoors_1328-3267.jpg?_wi=1",              imageAlt: "James Chen"
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-fashionable-well-dressed-man-with-beard-posing-outdoors_1328-3267.jpg",              imageAlt: "James Chen"
             },
             {
               name: "Emma Rodriguez",              handle: "@marketingleader",              testimonial: "Our engagement metrics tripled after their campaign launch. Highly recommended.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/young-woman-standing-inside-office-center_1303-22415.jpg?_wi=1",              imageAlt: "Emma Rodriguez"
+              imageSrc: "http://img.b2bpic.net/free-photo/young-woman-standing-inside-office-center_1303-22415.jpg",              imageAlt: "Emma Rodriguez"
             },
             {
               name: "Michael Torres",              handle: "@producthead",              testimonial: "The creative excellence and attention to detail set them apart from every other agency.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/senior-business-woman-smiling_1187-1564.jpg?_wi=1",              imageAlt: "Michael Torres"
+              imageSrc: "http://img.b2bpic.net/free-photo/senior-business-woman-smiling_1187-1564.jpg",              imageAlt: "Michael Torres"
             }
           ]}
           useInvertedBackground={false}
@@ -94,7 +94,7 @@ export default function LandingPage() {
           description="We believe great creative work requires deep understanding, strategic thinking, and meticulous execution."
           subdescription="Since 2018, we've partnered with ambitious brands to create digital experiences that resonate and drive measurable results."
           icon={Lightbulb}
-          imageSrc="http://img.b2bpic.net/free-vector/modern-clean-business-stationery-set-design_1017-15306.jpg?_wi=1"
+          imageSrc="http://img.b2bpic.net/free-vector/modern-clean-business-stationery-set-design_1017-15306.jpg"
           imageAlt="Our creative process"
           mediaAnimation="slide-up"
           useInvertedBackground={false}
@@ -132,7 +132,7 @@ export default function LandingPage() {
           description="A selection of our most impactful projects that showcase our range and depth of creative expertise."
           products={[
             {
-              id: "project-1",              name: "Tech Startup Rebrand",              price: "Complete Brand Overhaul",              variant: "Identity Design",              imageSrc: "http://img.b2bpic.net/free-vector/modern-clean-business-stationery-set-design_1017-15306.jpg?_wi=2",              imageAlt: "Tech startup rebrand project"
+              id: "project-1",              name: "Tech Startup Rebrand",              price: "Complete Brand Overhaul",              variant: "Identity Design",              imageSrc: "http://img.b2bpic.net/free-vector/modern-clean-business-stationery-set-design_1017-15306.jpg",              imageAlt: "Tech startup rebrand project"
             },
             {
               id: "project-2",              name: "E-Commerce Platform",              price: "Full UX/UI Design",              variant: "Web Experience",              imageSrc: "http://img.b2bpic.net/free-psd/business-template-design_23-2151085053.jpg",              imageAlt: "E-commerce platform design"
@@ -155,16 +155,16 @@ export default function LandingPage() {
           description="Our impact measured through real results delivered to our partners and their audiences."
           metrics={[
             {
-              id: "clients",              value: "50+",              title: "Brands Transformed",              description: "From startups to Fortune 500 companies"
+              id: "clients",              value: "50+",              title: "Brands Transformed",              description: "From startups to Fortune 500 companies",              imageSrc: "http://img.b2bpic.net/free-photo/happy-young-colleagues-office-coworking_171337-17719.jpg",              imageAlt: "Brands transformed metric"
             },
             {
-              id: "growth",              value: "300%",              title: "Average Client Growth",              description: "Within first year of engagement"
+              id: "growth",              value: "300%",              title: "Average Client Growth",              description: "Within first year of engagement",              imageSrc: "http://img.b2bpic.net/free-photo/happy-young-colleagues-office-coworking_171337-17719.jpg",              imageAlt: "Client growth metric"
             },
             {
-              id: "awards",              value: "25+",              title: "Industry Awards",              description: "Recognition for creative excellence"
+              id: "awards",              value: "25+",              title: "Industry Awards",              description: "Recognition for creative excellence",              imageSrc: "http://img.b2bpic.net/free-photo/happy-young-colleagues-office-coworking_171337-17719.jpg",              imageAlt: "Industry awards metric"
             },
             {
-              id: "team",              value: "30",              title: "Creative Professionals",              description: "Designers, strategists, and developers"
+              id: "team",              value: "30",              title: "Creative Professionals",              description: "Designers, strategists, and developers",              imageSrc: "http://img.b2bpic.net/free-photo/happy-young-colleagues-office-coworking_171337-17719.jpg",              imageAlt: "Creative team metric"
             }
           ]}
           animationType="slide-up"
@@ -179,22 +179,22 @@ export default function LandingPage() {
           description="Hear from the brands we've partnered with and the impact we've made on their growth."
           testimonials={[
             {
-              id: "1",              name: "Sarah Mitchell",              handle: "Creative Director, Innovate Labs",              testimonial: "They didn't just design for us—they understood our vision and elevated it beyond what we imagined possible.",              imageSrc: "http://img.b2bpic.net/free-photo/side-view-beautiful-woman-with-folded-arms-looking-camera_23-2147876783.jpg?_wi=2",              imageAlt: "Sarah Mitchell"
+              id: "1",              name: "Sarah Mitchell",              handle: "Creative Director, Innovate Labs",              testimonial: "They didn't just design for us—they understood our vision and elevated it beyond what we imagined possible.",              imageSrc: "http://img.b2bpic.net/free-photo/side-view-beautiful-woman-with-folded-arms-looking-camera_23-2147876783.jpg",              imageAlt: "Sarah Mitchell"
             },
             {
-              id: "2",              name: "James Chen",              handle: "Founder, Tech Ventures",              testimonial: "The strategic approach combined with stunning creative execution made all the difference in our market positioning.",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-fashionable-well-dressed-man-with-beard-posing-outdoors_1328-3267.jpg?_wi=2",              imageAlt: "James Chen"
+              id: "2",              name: "James Chen",              handle: "Founder, Tech Ventures",              testimonial: "The strategic approach combined with stunning creative execution made all the difference in our market positioning.",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-fashionable-well-dressed-man-with-beard-posing-outdoors_1328-3267.jpg",              imageAlt: "James Chen"
             },
             {
-              id: "3",              name: "Emma Rodriguez",              handle: "VP Marketing, Global Brands Inc",              testimonial: "Their campaign generated incredible engagement and truly resonated with our target audience.",              imageSrc: "http://img.b2bpic.net/free-photo/young-woman-standing-inside-office-center_1303-22415.jpg?_wi=2",              imageAlt: "Emma Rodriguez"
+              id: "3",              name: "Emma Rodriguez",              handle: "VP Marketing, Global Brands Inc",              testimonial: "Their campaign generated incredible engagement and truly resonated with our target audience.",              imageSrc: "http://img.b2bpic.net/free-photo/young-woman-standing-inside-office-center_1303-22415.jpg",              imageAlt: "Emma Rodriguez"
             },
             {
-              id: "4",              name: "Michael Torres",              handle: "Product Manager, Digital Collective",              testimonial: "The attention to detail and collaborative process made working with them a genuine pleasure.",              imageSrc: "http://img.b2bpic.net/free-photo/senior-business-woman-smiling_1187-1564.jpg?_wi=2",              imageAlt: "Michael Torres"
+              id: "4",              name: "Michael Torres",              handle: "Product Manager, Digital Collective",              testimonial: "The attention to detail and collaborative process made working with them a genuine pleasure.",              imageSrc: "http://img.b2bpic.net/free-photo/senior-business-woman-smiling_1187-1564.jpg",              imageAlt: "Michael Torres"
             },
             {
-              id: "5",              name: "Lisa Anderson",              handle: "CEO, Brand Dynamics",              testimonial: "They transformed our brand presence and our entire business trajectory changed for the better.",              imageSrc: "http://img.b2bpic.net/free-photo/side-view-beautiful-woman-with-folded-arms-looking-camera_23-2147876783.jpg?_wi=3",              imageAlt: "Lisa Anderson"
+              id: "5",              name: "Lisa Anderson",              handle: "CEO, Brand Dynamics",              testimonial: "They transformed our brand presence and our entire business trajectory changed for the better.",              imageSrc: "http://img.b2bpic.net/free-photo/side-view-beautiful-woman-with-folded-arms-looking-camera_23-2147876783.jpg",              imageAlt: "Lisa Anderson"
             },
             {
-              id: "6",              name: "David Lee",              handle: "Director, Creative Studios",              testimonial: "Exceptional creative partners who truly care about delivering excellence in everything they do.",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-fashionable-well-dressed-man-with-beard-posing-outdoors_1328-3267.jpg?_wi=3",              imageAlt: "David Lee"
+              id: "6",              name: "David Lee",              handle: "Director, Creative Studios",              testimonial: "Exceptional creative partners who truly care about delivering excellence in everything they do.",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-fashionable-well-dressed-man-with-beard-posing-outdoors_1328-3267.jpg",              imageAlt: "David Lee"
             }
           ]}
           animationType="slide-up"
